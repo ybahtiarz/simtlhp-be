@@ -1,0 +1,14 @@
+import { defineConfig } from "drizzle-kit";
+import { env } from "./src/config/env";
+
+export default defineConfig({
+  schema: "./src/db/schema.ts",
+  out: "./drizzle",
+  dialect: "mysql",
+  dbCredentials: {
+    host: env.DB_HOST,
+    port: env.DB_PORT,
+    user: env.DB_USERNAME,
+    database: env.DB_URL,
+  },
+});

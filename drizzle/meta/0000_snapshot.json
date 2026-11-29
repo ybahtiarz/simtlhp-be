@@ -1,0 +1,1805 @@
+{
+  "id": "00000000-0000-0000-0000-000000000000",
+  "prevId": "",
+  "version": "5",
+  "dialect": "mysql",
+  "tables": {
+    "data_umum_lhp": {
+      "name": "data_umum_lhp",
+      "columns": {
+        "id": {
+          "autoincrement": true,
+          "name": "id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_lhp": {
+          "autoincrement": false,
+          "name": "nomor_lhp",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "tanggal_lhp": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_lhp",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_surat_tugas": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_surat_tugas",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_surat_tugas": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_surat_tugas",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tahun_anggaran_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tahun_anggaran_obrik",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_obrik",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nama_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nama_obrik",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_obrik": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_obrik",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_loan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_loan",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_unit_pemeriksa": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_unit_pemeriksa",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_wasnal": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_wasnal",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_provinsi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_provinsi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_kabupaten_kota": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_kabupaten_kota",
+          "type": "varchar(20)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_kecamatan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_kecamatan",
+          "type": "varchar(20)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_jenis_lembaga": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_jenis_lembaga",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_menko": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_menko",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_departemen_lpnd_pemda": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_departemen_lpnd_pemda",
+          "type": "bigint(20)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_group_jenis_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_group_jenis_obrik",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_jenis_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_jenis_obrik",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_group_jenis_pemeriksaan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_group_jenis_pemeriksaan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_jenis_pemeriksaan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_jenis_pemeriksaan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tahun_pkpt": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tahun_pkpt",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_entry": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_entry",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_penggabungan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_penggabungan",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_arsip": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_arsip",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_jenis_anggaran": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_jenis_anggaran",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_anggaran_obrik": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_anggaran_obrik",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "realisasi_anggaran_obrik": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "realisasi_anggaran_obrik",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "anggaran_obrik_yg_diaudit": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "anggaran_obrik_yg_diaudit",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jumlah_kejadian_tp": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_kejadian_tp",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_tp": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_tp",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jumlah_kejadian_tpl": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_kejadian_tpl",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_tpl": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_tpl",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jumlah_kejadian_tpb": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_kejadian_tpb",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_tpb": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_tpb",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status_lhp": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "status_lhp",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_update_user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_update_user_id",
+          "type": "datetime",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_koreksi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_koreksi",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nip_penanggung_jawab_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nip_penanggung_jawab_obrik",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nama_penanggung_jawab_obrik": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nama_penanggung_jawab_obrik",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_jenis_lembaga_kord": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_jenis_lembaga_kord",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_menko_kord": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_menko_kord",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_departemen_lpnd_pemda_kor": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_departemen_lpnd_pemda_kor",
+          "type": "bigint(20)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id_insert": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id_insert",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jumlah_kejadian_potensi_kerugi": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_kejadian_potensi_kerugi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_potensi_kerugian": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_potensi_kerugian",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "path_lhp": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "path_lhp",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jumlah_temuan": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "jumlah_temuan_selesai": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_temuan_selesai",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "jumlah_rekomendasi": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_rekomendasi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "jumlah_rekomendasi_selesai": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_rekomendasi_selesai",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "total_nilai_rekomendasi": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "total_nilai_rekomendasi",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "saldo_keuangan": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "saldo_keuangan",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "default": 1,
+          "autoincrement": false,
+          "name": "status",
+          "type": "tinyint(4)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "created_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "updated_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_lhp_tahun_pkpt": {
+          "name": "idx_lhp_tahun_pkpt",
+          "columns": [
+            "tahun_pkpt"
+          ],
+          "isUnique": false
+        },
+        "idx_lhp_provinsi": {
+          "name": "idx_lhp_provinsi",
+          "columns": [
+            "kode_provinsi"
+          ],
+          "isUnique": false
+        },
+        "idx_lhp_jenis_obrik": {
+          "name": "idx_lhp_jenis_obrik",
+          "columns": [
+            "kode_jenis_obrik"
+          ],
+          "isUnique": false
+        },
+        "idx_lhp_status": {
+          "name": "idx_lhp_status",
+          "columns": [
+            "status"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "uniqueConstraints": {
+        "uq_nomor_lhp": {
+          "name": "uq_nomor_lhp",
+          "columns": [
+            "nomor_lhp"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "penyebab": {
+      "name": "penyebab",
+      "columns": {
+        "id": {
+          "autoincrement": true,
+          "name": "id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "temuan_id": {
+          "autoincrement": false,
+          "name": "temuan_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_lhp": {
+          "autoincrement": false,
+          "name": "nomor_lhp",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_temuan": {
+          "autoincrement": false,
+          "name": "nomor_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_sebab": {
+          "autoincrement": false,
+          "name": "nomor_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_sebab": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_group_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_sebab": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "memo_sebab": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "memo_sebab",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status_sebab": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "status_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_koreksi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_koreksi",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_update_user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_update_user_id",
+          "type": "datetime",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "created_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "updated_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_penyebab_nomor_lhp": {
+          "name": "idx_penyebab_nomor_lhp",
+          "columns": [
+            "nomor_lhp"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "fk_penyebab_temuan": {
+          "name": "fk_penyebab_temuan",
+          "tableFrom": "penyebab",
+          "tableTo": "temuan",
+          "columnsFrom": [
+            "temuan_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "restrict"
+        }
+      },
+      "uniqueConstraints": {
+        "uq_penyebab": {
+          "name": "uq_penyebab",
+          "columns": [
+            "temuan_id",
+            "nomor_sebab"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "ref_kode_group_jenis_obrik": {
+      "name": "ref_kode_group_jenis_obrik",
+      "columns": {
+        "kode_group_jenis_obrik": {
+          "autoincrement": false,
+          "name": "kode_group_jenis_obrik",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_group_jenis_obrik": {
+          "autoincrement": false,
+          "name": "nama_group_jenis_obrik",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {},
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "ref_kode_group_temuan": {
+      "name": "ref_kode_group_temuan",
+      "columns": {
+        "kode_group_temuan": {
+          "autoincrement": false,
+          "name": "kode_group_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_kode_group_temuan": {
+          "autoincrement": false,
+          "name": "nama_kode_group_temuan",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {},
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "ref_kode_group_tindaklanjut": {
+      "name": "ref_kode_group_tindaklanjut",
+      "columns": {
+        "kode_group_tindaklanjut": {
+          "autoincrement": false,
+          "name": "kode_group_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_kode_group_tindaklanjut": {
+          "autoincrement": false,
+          "name": "nama_kode_group_tindaklanjut",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {},
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "ref_kode_jenis_obrik": {
+      "name": "ref_kode_jenis_obrik",
+      "columns": {
+        "kode_jenis_obrik": {
+          "autoincrement": false,
+          "name": "kode_jenis_obrik",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_jenis_obrik": {
+          "autoincrement": false,
+          "name": "kode_group_jenis_obrik",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_kode_jenis_obrik": {
+          "autoincrement": false,
+          "name": "nama_kode_jenis_obrik",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_ref_kd_obrik_grp": {
+          "name": "idx_ref_kd_obrik_grp",
+          "columns": [
+            "kode_group_jenis_obrik"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "ref_kode_provinsi": {
+      "name": "ref_kode_provinsi",
+      "columns": {
+        "kode_provinsi": {
+          "autoincrement": false,
+          "name": "kode_provinsi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_provinsi": {
+          "autoincrement": false,
+          "name": "nama_provinsi",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {},
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "ref_kode_temuan": {
+      "name": "ref_kode_temuan",
+      "columns": {
+        "kode_temuan": {
+          "autoincrement": false,
+          "name": "kode_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_temuan": {
+          "autoincrement": false,
+          "name": "kode_group_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_kode_temuan": {
+          "autoincrement": false,
+          "name": "nama_kode_temuan",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_ref_kd_tem_grp": {
+          "name": "idx_ref_kd_tem_grp",
+          "columns": [
+            "kode_group_temuan"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "ref_kode_tindaklanjut": {
+      "name": "ref_kode_tindaklanjut",
+      "columns": {
+        "kode_tindaklanjut": {
+          "autoincrement": false,
+          "name": "kode_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_tindaklanjut": {
+          "autoincrement": false,
+          "name": "kode_group_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_kode_tindaklanjut": {
+          "autoincrement": false,
+          "name": "nama_kode_tindaklanjut",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_ref_kd_tl_grp": {
+          "name": "idx_ref_kd_tl_grp",
+          "columns": [
+            "kode_group_tindaklanjut"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraint": {}
+    },
+    "rekomendasi": {
+      "name": "rekomendasi",
+      "columns": {
+        "id": {
+          "autoincrement": true,
+          "name": "id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "temuan_id": {
+          "autoincrement": false,
+          "name": "temuan_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "penyebab_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "penyebab_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_lhp": {
+          "autoincrement": false,
+          "name": "nomor_lhp",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_temuan": {
+          "autoincrement": false,
+          "name": "nomor_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_sebab": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_rekomendasi": {
+          "autoincrement": false,
+          "name": "nomor_rekomendasi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_rekomendasi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_group_rekomendasi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_rekomendasi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_rekomendasi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_rekomendasi": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_rekomendasi",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "memo_rekomendasi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "memo_rekomendasi",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status_rekomendasi_legacy": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "status_rekomendasi_legacy",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_koreksi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_koreksi",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_update_user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_update_user_id",
+          "type": "datetime",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rekomendasi_aktual": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rekomendasi_aktual",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nilai_rp_rekomendasi_aktual": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_rekomendasi_aktual",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_mata_uang": {
+          "default": 1,
+          "autoincrement": false,
+          "name": "kode_mata_uang",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kurs": {
+          "default": "'1.0000'",
+          "autoincrement": false,
+          "name": "kurs",
+          "type": "decimal(18,4)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_kurs": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_kurs",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status_rekomendasi": {
+          "default": 1,
+          "autoincrement": false,
+          "name": "status_rekomendasi",
+          "type": "tinyint(4)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "created_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "updated_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_rek_temuan": {
+          "name": "idx_rek_temuan",
+          "columns": [
+            "temuan_id"
+          ],
+          "isUnique": false
+        },
+        "idx_rek_penyebab": {
+          "name": "idx_rek_penyebab",
+          "columns": [
+            "penyebab_id"
+          ],
+          "isUnique": false
+        },
+        "idx_rek_nomor_lhp": {
+          "name": "idx_rek_nomor_lhp",
+          "columns": [
+            "nomor_lhp"
+          ],
+          "isUnique": false
+        },
+        "idx_rek_status": {
+          "name": "idx_rek_status",
+          "columns": [
+            "status_rekomendasi"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "fk_rek_penyebab": {
+          "name": "fk_rek_penyebab",
+          "tableFrom": "rekomendasi",
+          "tableTo": "penyebab",
+          "columnsFrom": [
+            "penyebab_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "set null",
+          "onUpdate": "restrict"
+        },
+        "fk_rek_temuan": {
+          "name": "fk_rek_temuan",
+          "tableFrom": "rekomendasi",
+          "tableTo": "temuan",
+          "columnsFrom": [
+            "temuan_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "restrict"
+        }
+      },
+      "uniqueConstraints": {
+        "uq_rekomendasi": {
+          "name": "uq_rekomendasi",
+          "columns": [
+            "temuan_id",
+            "nomor_sebab",
+            "nomor_rekomendasi"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "temuan": {
+      "name": "temuan",
+      "columns": {
+        "id": {
+          "autoincrement": true,
+          "name": "id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "lhp_id": {
+          "autoincrement": false,
+          "name": "lhp_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_lhp": {
+          "autoincrement": false,
+          "name": "nomor_lhp",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_temuan": {
+          "autoincrement": false,
+          "name": "nomor_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_temuan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_group_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_temuan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_temuan": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_temuan",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "memo_temuan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "memo_temuan",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status_temuan_legacy": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "status_temuan_legacy",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jumlah_sebab": {
+          "default": 0,
+          "autoincrement": false,
+          "name": "jumlah_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_rekomendasi": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_rekomendasi",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_tindaklanjut": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_tindaklanjut",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_koreksi": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_koreksi",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_update_user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_update_user_id",
+          "type": "datetime",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_entry": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_entry",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tahun_anggaran": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tahun_anggaran",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_jenis_anggaran": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_jenis_anggaran",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_anggaran_obrik": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_anggaran_obrik",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "realisasi_anggaran_obrik": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "realisasi_anggaran_obrik",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "anggaran_obrik_yg_diaudit": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "anggaran_obrik_yg_diaudit",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_potensi_kerugian": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_potensi_kerugian",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_temuan_aktual": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_temuan_aktual",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nilai_rp_temuan_aktual": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_temuan_aktual",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_mata_uang": {
+          "default": 1,
+          "autoincrement": false,
+          "name": "kode_mata_uang",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kurs": {
+          "default": "'1.0000'",
+          "autoincrement": false,
+          "name": "kurs",
+          "type": "decimal(18,4)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_kurs": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_kurs",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "status_temuan": {
+          "default": 1,
+          "autoincrement": false,
+          "name": "status_temuan",
+          "type": "tinyint(4)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "created_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "updated_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_temuan_nomor_lhp": {
+          "name": "idx_temuan_nomor_lhp",
+          "columns": [
+            "nomor_lhp"
+          ],
+          "isUnique": false
+        },
+        "idx_temuan_kode": {
+          "name": "idx_temuan_kode",
+          "columns": [
+            "kode_temuan"
+          ],
+          "isUnique": false
+        },
+        "idx_temuan_status": {
+          "name": "idx_temuan_status",
+          "columns": [
+            "status_temuan"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "fk_temuan_lhp": {
+          "name": "fk_temuan_lhp",
+          "tableFrom": "temuan",
+          "tableTo": "data_umum_lhp",
+          "columnsFrom": [
+            "lhp_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "restrict"
+        }
+      },
+      "uniqueConstraints": {
+        "uq_temuan": {
+          "name": "uq_temuan",
+          "columns": [
+            "lhp_id",
+            "nomor_temuan"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    },
+    "tindaklanjut": {
+      "name": "tindaklanjut",
+      "columns": {
+        "id": {
+          "autoincrement": true,
+          "name": "id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "rekomendasi_id": {
+          "autoincrement": false,
+          "name": "rekomendasi_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "temuan_id": {
+          "autoincrement": false,
+          "name": "temuan_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "penyebab_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "penyebab_id",
+          "type": "bigint(20) unsigned",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_lhp": {
+          "autoincrement": false,
+          "name": "nomor_lhp",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_temuan": {
+          "autoincrement": false,
+          "name": "nomor_temuan",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_sebab": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_sebab",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_rekomendasi": {
+          "autoincrement": false,
+          "name": "nomor_rekomendasi",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nomor_tindaklanjut": {
+          "autoincrement": false,
+          "name": "nomor_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_group_tindaklanjut": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_group_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_tindaklanjut": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_rp_tindaklanjut": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_tindaklanjut",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "total_nilai_rp_tindaklanjut": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "total_nilai_rp_tindaklanjut",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "bukti_tptd": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "bukti_tptd",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "memo_tindaklanjut": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "memo_tindaklanjut",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_status_tindaklanjut": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "kode_status_tindaklanjut",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_tindaklanjut": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_tindaklanjut",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_laporan": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_laporan",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "user_id_insert": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "user_id_insert",
+          "type": "varchar(50)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_bukti_ssbp": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_bukti_ssbp",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_ssbp": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_ssbp",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "path_ssbp": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "path_ssbp",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_validasi_bank": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_validasi_bank",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_validasi_bank": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_validasi_bank",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "path_validasi_bank": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "path_validasi_bank",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nomor_bukti_kppn": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "nomor_bukti_kppn",
+          "type": "varchar(100)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_bukti_kppn": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_bukti_kppn",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "path_bukti_kppn": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "path_bukti_kppn",
+          "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nilai_tindaklanjut_aktual": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_tindaklanjut_aktual",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nilai_rp_tindaklanjut_aktual": {
+          "default": "'0.00'",
+          "autoincrement": false,
+          "name": "nilai_rp_tindaklanjut_aktual",
+          "type": "decimal(18,2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_mata_uang": {
+          "default": 1,
+          "autoincrement": false,
+          "name": "kode_mata_uang",
+          "type": "int(11)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kurs": {
+          "default": "'1.0000'",
+          "autoincrement": false,
+          "name": "kurs",
+          "type": "decimal(18,4)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "tanggal_kurs": {
+          "default": "'NULL'",
+          "autoincrement": false,
+          "name": "tanggal_kurs",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "created_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_at": {
+          "default": "'current_timestamp()'",
+          "autoincrement": false,
+          "name": "updated_at",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "compositePrimaryKeys": {},
+      "indexes": {
+        "idx_tl_rekomendasi": {
+          "name": "idx_tl_rekomendasi",
+          "columns": [
+            "rekomendasi_id"
+          ],
+          "isUnique": false
+        },
+        "idx_tl_temuan": {
+          "name": "idx_tl_temuan",
+          "columns": [
+            "temuan_id"
+          ],
+          "isUnique": false
+        },
+        "idx_tl_penyebab": {
+          "name": "idx_tl_penyebab",
+          "columns": [
+            "penyebab_id"
+          ],
+          "isUnique": false
+        },
+        "idx_tl_nomor_lhp": {
+          "name": "idx_tl_nomor_lhp",
+          "columns": [
+            "nomor_lhp"
+          ],
+          "isUnique": false
+        },
+        "idx_tl_kode": {
+          "name": "idx_tl_kode",
+          "columns": [
+            "kode_tindaklanjut"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "fk_tl_penyebab": {
+          "name": "fk_tl_penyebab",
+          "tableFrom": "tindaklanjut",
+          "tableTo": "penyebab",
+          "columnsFrom": [
+            "penyebab_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "set null",
+          "onUpdate": "restrict"
+        },
+        "fk_tl_rekomendasi": {
+          "name": "fk_tl_rekomendasi",
+          "tableFrom": "tindaklanjut",
+          "tableTo": "rekomendasi",
+          "columnsFrom": [
+            "rekomendasi_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "restrict"
+        },
+        "fk_tl_temuan": {
+          "name": "fk_tl_temuan",
+          "tableFrom": "tindaklanjut",
+          "tableTo": "temuan",
+          "columnsFrom": [
+            "temuan_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "restrict"
+        }
+      },
+      "uniqueConstraints": {
+        "uq_tindaklanjut": {
+          "name": "uq_tindaklanjut",
+          "columns": [
+            "rekomendasi_id",
+            "nomor_tindaklanjut"
+          ]
+        }
+      },
+      "checkConstraint": {}
+    }
+  },
+  "views": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "tables": {},
+    "indexes": {}
+  }
+}
