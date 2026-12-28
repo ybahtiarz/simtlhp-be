@@ -1,0 +1,4134 @@
+{
+  "type": "base",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "43536bd5-527c-4fa2-bd37-3dfa1c0343cf",
+  "prevIds": [
+    "00000000-0000-0000-0000-000000000000"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "data_umum_lhp"
+      ],
+      "writes": [
+        "s|tbl|public.data_umum_lhp",
+        "n|tbl|public.data_umum_lhp",
+        "e|tbl|public.data_umum_lhp",
+        "n|rel|public.data_umum_lhp",
+        "n|type|public.data_umum_lhp",
+        "n|rel|public.data_umum_lhp_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "penyebab"
+      ],
+      "writes": [
+        "s|tbl|public.penyebab",
+        "n|tbl|public.penyebab",
+        "e|tbl|public.penyebab",
+        "n|rel|public.penyebab",
+        "n|type|public.penyebab",
+        "n|rel|public.penyebab_pkey",
+        "n|rel|public.uq_penyebab_id_temuan"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_group_jenis_obrik"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_group_jenis_obrik",
+        "n|tbl|public.ref_kode_group_jenis_obrik",
+        "e|tbl|public.ref_kode_group_jenis_obrik",
+        "n|rel|public.ref_kode_group_jenis_obrik",
+        "n|type|public.ref_kode_group_jenis_obrik",
+        "n|rel|public.ref_kode_group_jenis_obrik_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_group_temuan"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_group_temuan",
+        "n|tbl|public.ref_kode_group_temuan",
+        "e|tbl|public.ref_kode_group_temuan",
+        "n|rel|public.ref_kode_group_temuan",
+        "n|type|public.ref_kode_group_temuan",
+        "n|rel|public.ref_kode_group_temuan_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_group_tindaklanjut"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_group_tindaklanjut",
+        "n|tbl|public.ref_kode_group_tindaklanjut",
+        "e|tbl|public.ref_kode_group_tindaklanjut",
+        "n|rel|public.ref_kode_group_tindaklanjut",
+        "n|type|public.ref_kode_group_tindaklanjut",
+        "n|rel|public.ref_kode_group_tindaklanjut_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_jenis_obrik"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_jenis_obrik",
+        "n|tbl|public.ref_kode_jenis_obrik",
+        "e|tbl|public.ref_kode_jenis_obrik",
+        "n|rel|public.ref_kode_jenis_obrik",
+        "n|type|public.ref_kode_jenis_obrik",
+        "n|rel|public.ref_kode_jenis_obrik_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_provinsi"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_provinsi",
+        "n|tbl|public.ref_kode_provinsi",
+        "e|tbl|public.ref_kode_provinsi",
+        "n|rel|public.ref_kode_provinsi",
+        "n|type|public.ref_kode_provinsi",
+        "n|rel|public.ref_kode_provinsi_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_temuan"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_temuan",
+        "n|tbl|public.ref_kode_temuan",
+        "e|tbl|public.ref_kode_temuan",
+        "n|rel|public.ref_kode_temuan",
+        "n|type|public.ref_kode_temuan",
+        "n|rel|public.ref_kode_temuan_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_tindaklanjut"
+      ],
+      "writes": [
+        "s|tbl|public.ref_kode_tindaklanjut",
+        "n|tbl|public.ref_kode_tindaklanjut",
+        "e|tbl|public.ref_kode_tindaklanjut",
+        "n|rel|public.ref_kode_tindaklanjut",
+        "n|type|public.ref_kode_tindaklanjut",
+        "n|rel|public.ref_kode_tindaklanjut_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "rekomendasi"
+      ],
+      "writes": [
+        "s|tbl|public.rekomendasi",
+        "n|tbl|public.rekomendasi",
+        "e|tbl|public.rekomendasi",
+        "n|rel|public.rekomendasi",
+        "n|type|public.rekomendasi",
+        "n|rel|public.rekomendasi_pkey",
+        "n|rel|public.uq_rekom_id_penyebab_temuan"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "temuan"
+      ],
+      "writes": [
+        "s|tbl|public.temuan",
+        "n|tbl|public.temuan",
+        "e|tbl|public.temuan",
+        "n|rel|public.temuan",
+        "n|type|public.temuan",
+        "n|rel|public.temuan_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "tindaklanjut"
+      ],
+      "writes": [
+        "s|tbl|public.tindaklanjut",
+        "n|tbl|public.tindaklanjut",
+        "e|tbl|public.tindaklanjut",
+        "n|rel|public.tindaklanjut",
+        "n|type|public.tindaklanjut",
+        "n|rel|public.tindaklanjut_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "data_umum_lhp",
+        "idx_lhp_deleted_at"
+      ],
+      "writes": [
+        "s|idx|public.idx_lhp_deleted_at",
+        "n|idx|public.idx_lhp_deleted_at",
+        "e|idx|public.idx_lhp_deleted_at",
+        "n|rel|public.idx_lhp_deleted_at"
+      ],
+      "reads": [
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.data_umum_lhp.deleted_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "data_umum_lhp",
+        "idx_lhp_jenis_obrik"
+      ],
+      "writes": [
+        "s|idx|public.idx_lhp_jenis_obrik",
+        "n|idx|public.idx_lhp_jenis_obrik",
+        "e|idx|public.idx_lhp_jenis_obrik",
+        "n|rel|public.idx_lhp_jenis_obrik"
+      ],
+      "reads": [
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.data_umum_lhp.kode_jenis_obrik"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "data_umum_lhp",
+        "idx_lhp_provinsi"
+      ],
+      "writes": [
+        "s|idx|public.idx_lhp_provinsi",
+        "n|idx|public.idx_lhp_provinsi",
+        "e|idx|public.idx_lhp_provinsi",
+        "n|rel|public.idx_lhp_provinsi"
+      ],
+      "reads": [
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.data_umum_lhp.kode_provinsi"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "data_umum_lhp",
+        "idx_lhp_status"
+      ],
+      "writes": [
+        "s|idx|public.idx_lhp_status",
+        "n|idx|public.idx_lhp_status",
+        "e|idx|public.idx_lhp_status",
+        "n|rel|public.idx_lhp_status"
+      ],
+      "reads": [
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.data_umum_lhp.status"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "data_umum_lhp",
+        "idx_lhp_tahun_pkpt"
+      ],
+      "writes": [
+        "s|idx|public.idx_lhp_tahun_pkpt",
+        "n|idx|public.idx_lhp_tahun_pkpt",
+        "e|idx|public.idx_lhp_tahun_pkpt",
+        "n|rel|public.idx_lhp_tahun_pkpt"
+      ],
+      "reads": [
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.data_umum_lhp.tahun_pkpt"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "data_umum_lhp",
+        "uq_lhp_nomor_lhp_active"
+      ],
+      "writes": [
+        "s|idx|public.uq_lhp_nomor_lhp_active",
+        "n|idx|public.uq_lhp_nomor_lhp_active",
+        "e|idx|public.uq_lhp_nomor_lhp_active",
+        "n|rel|public.uq_lhp_nomor_lhp_active"
+      ],
+      "reads": [
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.data_umum_lhp.nomor_lhp"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "penyebab",
+        "idx_penyebab_deleted_at"
+      ],
+      "writes": [
+        "s|idx|public.idx_penyebab_deleted_at",
+        "n|idx|public.idx_penyebab_deleted_at",
+        "e|idx|public.idx_penyebab_deleted_at",
+        "n|rel|public.idx_penyebab_deleted_at"
+      ],
+      "reads": [
+        "n|tbl|public.penyebab",
+        "n|sch|public",
+        "n|col|public.penyebab.deleted_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "penyebab",
+        "idx_penyebab_temuan"
+      ],
+      "writes": [
+        "s|idx|public.idx_penyebab_temuan",
+        "n|idx|public.idx_penyebab_temuan",
+        "e|idx|public.idx_penyebab_temuan",
+        "n|rel|public.idx_penyebab_temuan"
+      ],
+      "reads": [
+        "n|tbl|public.penyebab",
+        "n|sch|public",
+        "n|col|public.penyebab.temuan_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "penyebab",
+        "uq_penyebab_temuan_no_active"
+      ],
+      "writes": [
+        "s|idx|public.uq_penyebab_temuan_no_active",
+        "n|idx|public.uq_penyebab_temuan_no_active",
+        "e|idx|public.uq_penyebab_temuan_no_active",
+        "n|rel|public.uq_penyebab_temuan_no_active"
+      ],
+      "reads": [
+        "n|tbl|public.penyebab",
+        "n|sch|public",
+        "n|col|public.penyebab.temuan_id",
+        "n|col|public.penyebab.nomor_sebab"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "ref_kode_jenis_obrik",
+        "idx_ref_kd_obrik_grp"
+      ],
+      "writes": [
+        "s|idx|public.idx_ref_kd_obrik_grp",
+        "n|idx|public.idx_ref_kd_obrik_grp",
+        "e|idx|public.idx_ref_kd_obrik_grp",
+        "n|rel|public.idx_ref_kd_obrik_grp"
+      ],
+      "reads": [
+        "n|tbl|public.ref_kode_jenis_obrik",
+        "n|sch|public",
+        "n|col|public.ref_kode_jenis_obrik.kode_group_jenis_obrik"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "ref_kode_temuan",
+        "idx_ref_kd_tem_grp"
+      ],
+      "writes": [
+        "s|idx|public.idx_ref_kd_tem_grp",
+        "n|idx|public.idx_ref_kd_tem_grp",
+        "e|idx|public.idx_ref_kd_tem_grp",
+        "n|rel|public.idx_ref_kd_tem_grp"
+      ],
+      "reads": [
+        "n|tbl|public.ref_kode_temuan",
+        "n|sch|public",
+        "n|col|public.ref_kode_temuan.kode_group_temuan"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "ref_kode_tindaklanjut",
+        "idx_ref_kd_tl_grp"
+      ],
+      "writes": [
+        "s|idx|public.idx_ref_kd_tl_grp",
+        "n|idx|public.idx_ref_kd_tl_grp",
+        "e|idx|public.idx_ref_kd_tl_grp",
+        "n|rel|public.idx_ref_kd_tl_grp"
+      ],
+      "reads": [
+        "n|tbl|public.ref_kode_tindaklanjut",
+        "n|sch|public",
+        "n|col|public.ref_kode_tindaklanjut.kode_group_tindaklanjut"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rekomendasi",
+        "idx_rek_deleted_at"
+      ],
+      "writes": [
+        "s|idx|public.idx_rek_deleted_at",
+        "n|idx|public.idx_rek_deleted_at",
+        "e|idx|public.idx_rek_deleted_at",
+        "n|rel|public.idx_rek_deleted_at"
+      ],
+      "reads": [
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|col|public.rekomendasi.deleted_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rekomendasi",
+        "idx_rek_penyebab"
+      ],
+      "writes": [
+        "s|idx|public.idx_rek_penyebab",
+        "n|idx|public.idx_rek_penyebab",
+        "e|idx|public.idx_rek_penyebab",
+        "n|rel|public.idx_rek_penyebab"
+      ],
+      "reads": [
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|col|public.rekomendasi.penyebab_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rekomendasi",
+        "idx_rek_status"
+      ],
+      "writes": [
+        "s|idx|public.idx_rek_status",
+        "n|idx|public.idx_rek_status",
+        "e|idx|public.idx_rek_status",
+        "n|rel|public.idx_rek_status"
+      ],
+      "reads": [
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|col|public.rekomendasi.status_rekomendasi"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rekomendasi",
+        "idx_rek_temuan"
+      ],
+      "writes": [
+        "s|idx|public.idx_rek_temuan",
+        "n|idx|public.idx_rek_temuan",
+        "e|idx|public.idx_rek_temuan",
+        "n|rel|public.idx_rek_temuan"
+      ],
+      "reads": [
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|col|public.rekomendasi.temuan_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "rekomendasi",
+        "uq_rekom_penyebab_no_active"
+      ],
+      "writes": [
+        "s|idx|public.uq_rekom_penyebab_no_active",
+        "n|idx|public.uq_rekom_penyebab_no_active",
+        "e|idx|public.uq_rekom_penyebab_no_active",
+        "n|rel|public.uq_rekom_penyebab_no_active"
+      ],
+      "reads": [
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|col|public.rekomendasi.penyebab_id",
+        "n|col|public.rekomendasi.nomor_rekomendasi"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "temuan",
+        "idx_temuan_deleted_at"
+      ],
+      "writes": [
+        "s|idx|public.idx_temuan_deleted_at",
+        "n|idx|public.idx_temuan_deleted_at",
+        "e|idx|public.idx_temuan_deleted_at",
+        "n|rel|public.idx_temuan_deleted_at"
+      ],
+      "reads": [
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|col|public.temuan.deleted_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "temuan",
+        "idx_temuan_kode"
+      ],
+      "writes": [
+        "s|idx|public.idx_temuan_kode",
+        "n|idx|public.idx_temuan_kode",
+        "e|idx|public.idx_temuan_kode",
+        "n|rel|public.idx_temuan_kode"
+      ],
+      "reads": [
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|col|public.temuan.kode_temuan"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "temuan",
+        "idx_temuan_lhp"
+      ],
+      "writes": [
+        "s|idx|public.idx_temuan_lhp",
+        "n|idx|public.idx_temuan_lhp",
+        "e|idx|public.idx_temuan_lhp",
+        "n|rel|public.idx_temuan_lhp"
+      ],
+      "reads": [
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|col|public.temuan.lhp_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "temuan",
+        "idx_temuan_status"
+      ],
+      "writes": [
+        "s|idx|public.idx_temuan_status",
+        "n|idx|public.idx_temuan_status",
+        "e|idx|public.idx_temuan_status",
+        "n|rel|public.idx_temuan_status"
+      ],
+      "reads": [
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|col|public.temuan.status_temuan"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "temuan",
+        "uq_temuan_lhp_no_active"
+      ],
+      "writes": [
+        "s|idx|public.uq_temuan_lhp_no_active",
+        "n|idx|public.uq_temuan_lhp_no_active",
+        "e|idx|public.uq_temuan_lhp_no_active",
+        "n|rel|public.uq_temuan_lhp_no_active"
+      ],
+      "reads": [
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|col|public.temuan.lhp_id",
+        "n|col|public.temuan.nomor_temuan"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tindaklanjut",
+        "idx_tl_deleted_at"
+      ],
+      "writes": [
+        "s|idx|public.idx_tl_deleted_at",
+        "n|idx|public.idx_tl_deleted_at",
+        "e|idx|public.idx_tl_deleted_at",
+        "n|rel|public.idx_tl_deleted_at"
+      ],
+      "reads": [
+        "n|tbl|public.tindaklanjut",
+        "n|sch|public",
+        "n|col|public.tindaklanjut.deleted_at"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tindaklanjut",
+        "idx_tl_kode"
+      ],
+      "writes": [
+        "s|idx|public.idx_tl_kode",
+        "n|idx|public.idx_tl_kode",
+        "e|idx|public.idx_tl_kode",
+        "n|rel|public.idx_tl_kode"
+      ],
+      "reads": [
+        "n|tbl|public.tindaklanjut",
+        "n|sch|public",
+        "n|col|public.tindaklanjut.kode_tindaklanjut"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tindaklanjut",
+        "idx_tl_rekomendasi"
+      ],
+      "writes": [
+        "s|idx|public.idx_tl_rekomendasi",
+        "n|idx|public.idx_tl_rekomendasi",
+        "e|idx|public.idx_tl_rekomendasi",
+        "n|rel|public.idx_tl_rekomendasi"
+      ],
+      "reads": [
+        "n|tbl|public.tindaklanjut",
+        "n|sch|public",
+        "n|col|public.tindaklanjut.rekomendasi_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tindaklanjut",
+        "idx_tl_temuan"
+      ],
+      "writes": [
+        "s|idx|public.idx_tl_temuan",
+        "n|idx|public.idx_tl_temuan",
+        "e|idx|public.idx_tl_temuan",
+        "n|rel|public.idx_tl_temuan"
+      ],
+      "reads": [
+        "n|tbl|public.tindaklanjut",
+        "n|sch|public",
+        "n|col|public.tindaklanjut.temuan_id"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "tindaklanjut",
+        "uq_tl_rekom_no_active"
+      ],
+      "writes": [
+        "s|idx|public.uq_tl_rekom_no_active",
+        "n|idx|public.uq_tl_rekom_no_active",
+        "e|idx|public.uq_tl_rekom_no_active",
+        "n|rel|public.uq_tl_rekom_no_active"
+      ],
+      "reads": [
+        "n|tbl|public.tindaklanjut",
+        "n|sch|public",
+        "n|col|public.tindaklanjut.rekomendasi_id",
+        "n|col|public.tindaklanjut.nomor_tindaklanjut"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_tindaklanjut"
+      ],
+      "writes": [
+        "s|fk|public.ref_kode_tindaklanjut.fk_ref_tl_group",
+        "n|fk|public.ref_kode_tindaklanjut.fk_ref_tl_group",
+        "e|fk|public.ref_kode_tindaklanjut.fk_ref_tl_group",
+        "n|con|public.ref_kode_tindaklanjut.fk_ref_tl_group"
+      ],
+      "reads": [
+        "n|tbl|public.ref_kode_tindaklanjut",
+        "n|sch|public",
+        "n|tbl|public.ref_kode_group_tindaklanjut",
+        "n|sch|public",
+        "n|col|public.ref_kode_tindaklanjut.kode_group_tindaklanjut",
+        "n|col|public.ref_kode_group_tindaklanjut.kode_group_tindaklanjut",
+        "e|uniqueness|public.ref_kode_group_tindaklanjut.kode_group_tindaklanjut"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_temuan"
+      ],
+      "writes": [
+        "s|fk|public.ref_kode_temuan.fk_ref_temuan_group",
+        "n|fk|public.ref_kode_temuan.fk_ref_temuan_group",
+        "e|fk|public.ref_kode_temuan.fk_ref_temuan_group",
+        "n|con|public.ref_kode_temuan.fk_ref_temuan_group"
+      ],
+      "reads": [
+        "n|tbl|public.ref_kode_temuan",
+        "n|sch|public",
+        "n|tbl|public.ref_kode_group_temuan",
+        "n|sch|public",
+        "n|col|public.ref_kode_temuan.kode_group_temuan",
+        "n|col|public.ref_kode_group_temuan.kode_group_temuan",
+        "e|uniqueness|public.ref_kode_group_temuan.kode_group_temuan"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "ref_kode_jenis_obrik"
+      ],
+      "writes": [
+        "s|fk|public.ref_kode_jenis_obrik.fk_ref_obrik_group",
+        "n|fk|public.ref_kode_jenis_obrik.fk_ref_obrik_group",
+        "e|fk|public.ref_kode_jenis_obrik.fk_ref_obrik_group",
+        "n|con|public.ref_kode_jenis_obrik.fk_ref_obrik_group"
+      ],
+      "reads": [
+        "n|tbl|public.ref_kode_jenis_obrik",
+        "n|sch|public",
+        "n|tbl|public.ref_kode_group_jenis_obrik",
+        "n|sch|public",
+        "n|col|public.ref_kode_jenis_obrik.kode_group_jenis_obrik",
+        "n|col|public.ref_kode_group_jenis_obrik.kode_group_jenis_obrik",
+        "e|uniqueness|public.ref_kode_group_jenis_obrik.kode_group_jenis_obrik"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "temuan"
+      ],
+      "writes": [
+        "s|fk|public.temuan.fk_temuan_lhp",
+        "n|fk|public.temuan.fk_temuan_lhp",
+        "e|fk|public.temuan.fk_temuan_lhp",
+        "n|con|public.temuan.fk_temuan_lhp"
+      ],
+      "reads": [
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|tbl|public.data_umum_lhp",
+        "n|sch|public",
+        "n|col|public.temuan.lhp_id",
+        "n|col|public.data_umum_lhp.id",
+        "e|uniqueness|public.data_umum_lhp.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "penyebab"
+      ],
+      "writes": [
+        "s|fk|public.penyebab.fk_penyebab_temuan",
+        "n|fk|public.penyebab.fk_penyebab_temuan",
+        "e|fk|public.penyebab.fk_penyebab_temuan",
+        "n|con|public.penyebab.fk_penyebab_temuan"
+      ],
+      "reads": [
+        "n|tbl|public.penyebab",
+        "n|sch|public",
+        "n|tbl|public.temuan",
+        "n|sch|public",
+        "n|col|public.penyebab.temuan_id",
+        "n|col|public.temuan.id",
+        "e|uniqueness|public.temuan.id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "rekomendasi"
+      ],
+      "writes": [
+        "s|fk|public.rekomendasi.fk_rek_penyebab_komposit",
+        "n|fk|public.rekomendasi.fk_rek_penyebab_komposit",
+        "e|fk|public.rekomendasi.fk_rek_penyebab_komposit",
+        "n|con|public.rekomendasi.fk_rek_penyebab_komposit"
+      ],
+      "reads": [
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|tbl|public.penyebab",
+        "n|sch|public",
+        "n|col|public.rekomendasi.penyebab_id",
+        "n|col|public.rekomendasi.temuan_id",
+        "n|col|public.penyebab.id",
+        "n|col|public.penyebab.temuan_id",
+        "e|uniqueness|public.penyebab.id.temuan_id"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "tindaklanjut"
+      ],
+      "writes": [
+        "s|fk|public.tindaklanjut.fk_tl_rekomendasi_komposit",
+        "n|fk|public.tindaklanjut.fk_tl_rekomendasi_komposit",
+        "e|fk|public.tindaklanjut.fk_tl_rekomendasi_komposit",
+        "n|con|public.tindaklanjut.fk_tl_rekomendasi_komposit"
+      ],
+      "reads": [
+        "n|tbl|public.tindaklanjut",
+        "n|sch|public",
+        "n|tbl|public.rekomendasi",
+        "n|sch|public",
+        "n|col|public.tindaklanjut.rekomendasi_id",
+        "n|col|public.tindaklanjut.penyebab_id",
+        "n|col|public.tindaklanjut.temuan_id",
+        "n|col|public.rekomendasi.id",
+        "n|col|public.rekomendasi.penyebab_id",
+        "n|col|public.rekomendasi.temuan_id",
+        "e|uniqueness|public.rekomendasi.id.penyebab_id.temuan_id"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_audit_data_anomali"
+      ],
+      "writes": [
+        "s|view|public.v_audit_data_anomali",
+        "n|view|public.v_audit_data_anomali",
+        "e|view|public.v_audit_data_anomali",
+        "n|rel|public.v_audit_data_anomali",
+        "n|type|public.v_audit_data_anomali"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_rekap_lhp_dashboard"
+      ],
+      "writes": [
+        "s|view|public.v_rekap_lhp_dashboard",
+        "n|view|public.v_rekap_lhp_dashboard",
+        "e|view|public.v_rekap_lhp_dashboard",
+        "n|rel|public.v_rekap_lhp_dashboard",
+        "n|type|public.v_rekap_lhp_dashboard"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_rekomendasi_lengkap"
+      ],
+      "writes": [
+        "s|view|public.v_rekomendasi_lengkap",
+        "n|view|public.v_rekomendasi_lengkap",
+        "e|view|public.v_rekomendasi_lengkap",
+        "n|rel|public.v_rekomendasi_lengkap",
+        "n|type|public.v_rekomendasi_lengkap"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_saldo_rekomendasi_aktif"
+      ],
+      "writes": [
+        "s|view|public.v_saldo_rekomendasi_aktif",
+        "n|view|public.v_saldo_rekomendasi_aktif",
+        "e|view|public.v_saldo_rekomendasi_aktif",
+        "n|rel|public.v_saldo_rekomendasi_aktif",
+        "n|type|public.v_saldo_rekomendasi_aktif"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_statistik_per_tahun_pkpt"
+      ],
+      "writes": [
+        "s|view|public.v_statistik_per_tahun_pkpt",
+        "n|view|public.v_statistik_per_tahun_pkpt",
+        "e|view|public.v_statistik_per_tahun_pkpt",
+        "n|rel|public.v_statistik_per_tahun_pkpt",
+        "n|type|public.v_statistik_per_tahun_pkpt"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_temuan_lengkap"
+      ],
+      "writes": [
+        "s|view|public.v_temuan_lengkap",
+        "n|view|public.v_temuan_lengkap",
+        "e|view|public.v_temuan_lengkap",
+        "n|rel|public.v_temuan_lengkap",
+        "n|type|public.v_temuan_lengkap"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_view",
+      "statementTarget": [
+        "view",
+        "public",
+        "v_tindaklanjut_lengkap"
+      ],
+      "writes": [
+        "s|view|public.v_tindaklanjut_lengkap",
+        "n|view|public.v_tindaklanjut_lengkap",
+        "e|view|public.v_tindaklanjut_lengkap",
+        "n|rel|public.v_tindaklanjut_lengkap",
+        "n|type|public.v_tindaklanjut_lengkap"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    }
+  ],
+  "ddl": [
+    {
+      "schema": "public",
+      "name": "data_umum_lhp",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "penyebab",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_group_jenis_obrik",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_group_temuan",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_group_tindaklanjut",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_jenis_obrik",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_provinsi",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_temuan",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "ref_kode_tindaklanjut",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "rekomendasi",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "temuan",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "name": "tindaklanjut",
+      "isRlsEnabled": false,
+      "entityType": "tables"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_tindaklanjut",
+      "name": "kode_group_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_tindaklanjut",
+      "name": "kode_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_temuan",
+      "name": "kode_group_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_temuan",
+      "name": "kode_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_jenis_obrik",
+      "name": "kode_group_jenis_obrik",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_jenis_obrik",
+      "name": "kode_jenis_obrik",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_provinsi",
+      "name": "kode_provinsi",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "id",
+      "type": "bigserial",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "id",
+      "type": "bigserial",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "id",
+      "type": "bigserial",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "id",
+      "type": "bigserial",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "id",
+      "type": "bigserial",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_tindaklanjut",
+      "name": "nama_kode_group_tindaklanjut",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_tindaklanjut",
+      "name": "kode_group_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_temuan",
+      "name": "nama_kode_group_temuan",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_temuan",
+      "name": "kode_group_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_jenis_obrik",
+      "name": "nama_group_jenis_obrik",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_jenis_obrik",
+      "name": "kode_group_jenis_obrik",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_provinsi",
+      "name": "nama_provinsi",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nomor_lhp",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "lhp_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "temuan_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "penyebab_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "rekomendasi_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_tindaklanjut",
+      "name": "nama_kode_tindaklanjut",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_temuan",
+      "name": "nama_kode_temuan",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_jenis_obrik",
+      "name": "nama_kode_jenis_obrik",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tanggal_lhp",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "nomor_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "nomor_sebab",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "temuan_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "penyebab_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nomor_surat_tugas",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "kode_group_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "kode_group_sebab",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "nomor_rekomendasi",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "temuan_id",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tanggal_surat_tugas",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "kode_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "kode_sebab",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "kode_group_rekomendasi",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "nomor_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tahun_anggaran_obrik",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "nilai_rp_temuan",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "memo_sebab",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "kode_rekomendasi",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "kode_group_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_obrik",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "memo_temuan",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "status_sebab",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "nilai_rp_rekomendasi",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "kode_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nama_obrik",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "status_temuan_legacy",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "is_auto_generated",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "memo_rekomendasi",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "nilai_rp_tindaklanjut",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nilai_obrik",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "jumlah_sebab",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "tanggal_koreksi",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "status_rekomendasi_legacy",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "total_nilai_rp_tindaklanjut",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nomor_loan",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "nilai_rp_rekomendasi",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "user_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "tanggal_koreksi",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "bukti_tptd",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_unit_pemeriksa",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "nilai_rp_tindaklanjut",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "tanggal_update_user_id",
+      "type": "timestamp",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "user_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "memo_tindaklanjut",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_wasnal",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "tanggal_koreksi",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "tanggal_update_user_id",
+      "type": "timestamp",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "kode_status_tindaklanjut",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_provinsi",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "user_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "status_rekomendasi",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "1",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "tanggal_tindaklanjut",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_kabupaten_kota",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "tanggal_update_user_id",
+      "type": "timestamp",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "tanggal_laporan",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_kecamatan",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "tanggal_entry",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "user_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_jenis_lembaga",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "tahun_anggaran",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "user_id_insert",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_menko",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "kode_jenis_anggaran",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "nomor_bukti_ssbp",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_departemen_lpnd_pemda",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "nilai_anggaran_obrik",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "tanggal_ssbp",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_group_jenis_obrik",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "realisasi_anggaran_obrik",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "path_ssbp",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_jenis_obrik",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "anggaran_obrik_yg_diaudit",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "nomor_validasi_bank",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_group_jenis_pemeriksaan",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "nilai_rp_potensi_kerugian",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "tanggal_validasi_bank",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_jenis_pemeriksaan",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "status_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "1",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "path_validasi_bank",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tahun_pkpt",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "nomor_bukti_kppn",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tanggal_entry",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "tanggal_bukti_kppn",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tanggal_penggabungan",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "path_bukti_kppn",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nomor_arsip",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_jenis_anggaran",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nilai_anggaran_obrik",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "realisasi_anggaran_obrik",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "anggaran_obrik_yg_diaudit",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_kejadian_tp",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nilai_rp_tp",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_kejadian_tpl",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nilai_rp_tpl",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_kejadian_tpb",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nilai_rp_tpb",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "status_lhp",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "user_id",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tanggal_update_user_id",
+      "type": "timestamp",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "tanggal_koreksi",
+      "type": "date",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nip_penanggung_jawab_obrik",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nama_penanggung_jawab_obrik",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_jenis_lembaga_kord",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_menko_kord",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "kode_departemen_lpnd_pemda_kor",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "user_id_insert",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_kejadian_potensi_kerugi",
+      "type": "bigint",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "nilai_rp_potensi_kerugian",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "path_lhp",
+      "type": "text",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_temuan",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_temuan_selesai",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_rekomendasi",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "jumlah_rekomendasi_selesai",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "0",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "total_nilai_rekomendasi",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "saldo_keuangan",
+      "type": "numeric(18,2)",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "'0.00'",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "status",
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "1",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "now()",
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "deleted_at",
+      "type": "timestamp with time zone",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "idx_lhp_deleted_at",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "deleted_at"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "idx_lhp_jenis_obrik",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_jenis_obrik"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "idx_lhp_provinsi",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_provinsi"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "idx_lhp_status",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "status"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "idx_lhp_tahun_pkpt",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "tahun_pkpt"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "idx_penyebab_deleted_at",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "deleted_at"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "idx_penyebab_temuan",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "temuan_id"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_jenis_obrik",
+      "name": "idx_ref_kd_obrik_grp",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_group_jenis_obrik"
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_temuan",
+      "name": "idx_ref_kd_tem_grp",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_group_temuan"
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_tindaklanjut",
+      "name": "idx_ref_kd_tl_grp",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_group_tindaklanjut"
+        }
+      ],
+      "isUnique": false,
+      "where": null,
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "idx_rek_deleted_at",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "deleted_at"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "idx_rek_penyebab",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "penyebab_id"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "idx_rek_status",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "status_rekomendasi"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "idx_rek_temuan",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "temuan_id"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "idx_temuan_deleted_at",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "deleted_at"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "idx_temuan_kode",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_temuan"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "idx_temuan_lhp",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "lhp_id"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "idx_temuan_status",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "status_temuan"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "idx_tl_deleted_at",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "deleted_at"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "idx_tl_kode",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "kode_tindaklanjut"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "idx_tl_rekomendasi",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "rekomendasi_id"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "idx_tl_temuan",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "temuan_id"
+        }
+      ],
+      "isUnique": false,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "uq_lhp_nomor_lhp_active",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "nomor_lhp"
+        }
+      ],
+      "isUnique": true,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "uq_penyebab_temuan_no_active",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "temuan_id"
+        },
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "nomor_sebab"
+        }
+      ],
+      "isUnique": true,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "uq_rekom_penyebab_no_active",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "penyebab_id"
+        },
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "nomor_rekomendasi"
+        }
+      ],
+      "isUnique": true,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "uq_temuan_lhp_no_active",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "lhp_id"
+        },
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "nomor_temuan"
+        }
+      ],
+      "isUnique": true,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "uq_tl_rekom_no_active",
+      "nameExplicit": true,
+      "columns": [
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "rekomendasi_id"
+        },
+        {
+          "asc": true,
+          "nullsFirst": false,
+          "opclass": null,
+          "isExpression": false,
+          "value": "nomor_tindaklanjut"
+        }
+      ],
+      "isUnique": true,
+      "where": "(deleted_at IS NULL)",
+      "with": "",
+      "method": "btree",
+      "entityType": "indexes"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_tindaklanjut",
+      "name": "fk_ref_tl_group",
+      "nameExplicit": true,
+      "columns": [
+        "kode_group_tindaklanjut"
+      ],
+      "schemaTo": "public",
+      "tableTo": "ref_kode_group_tindaklanjut",
+      "columnsTo": [
+        "kode_group_tindaklanjut"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "NO ACTION",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_temuan",
+      "name": "fk_ref_temuan_group",
+      "nameExplicit": true,
+      "columns": [
+        "kode_group_temuan"
+      ],
+      "schemaTo": "public",
+      "tableTo": "ref_kode_group_temuan",
+      "columnsTo": [
+        "kode_group_temuan"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "NO ACTION",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_jenis_obrik",
+      "name": "fk_ref_obrik_group",
+      "nameExplicit": true,
+      "columns": [
+        "kode_group_jenis_obrik"
+      ],
+      "schemaTo": "public",
+      "tableTo": "ref_kode_group_jenis_obrik",
+      "columnsTo": [
+        "kode_group_jenis_obrik"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "NO ACTION",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "fk_temuan_lhp",
+      "nameExplicit": true,
+      "columns": [
+        "lhp_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "data_umum_lhp",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "CASCADE",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "fk_penyebab_temuan",
+      "nameExplicit": true,
+      "columns": [
+        "temuan_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "temuan",
+      "columnsTo": [
+        "id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "CASCADE",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "fk_rek_penyebab_komposit",
+      "nameExplicit": true,
+      "columns": [
+        "penyebab_id",
+        "temuan_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "penyebab",
+      "columnsTo": [
+        "id",
+        "temuan_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "CASCADE",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "fk_tl_rekomendasi_komposit",
+      "nameExplicit": true,
+      "columns": [
+        "rekomendasi_id",
+        "penyebab_id",
+        "temuan_id"
+      ],
+      "schemaTo": "public",
+      "tableTo": "rekomendasi",
+      "columnsTo": [
+        "id",
+        "penyebab_id",
+        "temuan_id"
+      ],
+      "onUpdate": "NO ACTION",
+      "onDelete": "CASCADE",
+      "entityType": "fks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_tindaklanjut",
+      "name": "ref_kode_group_tindaklanjut_pkey",
+      "columns": [
+        "kode_group_tindaklanjut"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_tindaklanjut",
+      "name": "ref_kode_tindaklanjut_pkey",
+      "columns": [
+        "kode_tindaklanjut"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_temuan",
+      "name": "ref_kode_group_temuan_pkey",
+      "columns": [
+        "kode_group_temuan"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_temuan",
+      "name": "ref_kode_temuan_pkey",
+      "columns": [
+        "kode_temuan"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_group_jenis_obrik",
+      "name": "ref_kode_group_jenis_obrik_pkey",
+      "columns": [
+        "kode_group_jenis_obrik"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_jenis_obrik",
+      "name": "ref_kode_jenis_obrik_pkey",
+      "columns": [
+        "kode_jenis_obrik"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "ref_kode_provinsi",
+      "name": "ref_kode_provinsi_pkey",
+      "columns": [
+        "kode_provinsi"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "data_umum_lhp",
+      "name": "data_umum_lhp_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "temuan",
+      "name": "temuan_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "penyebab_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "rekomendasi_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "tindaklanjut",
+      "name": "tindaklanjut_pkey",
+      "columns": [
+        "id"
+      ],
+      "nameExplicit": true,
+      "entityType": "pks"
+    },
+    {
+      "schema": "public",
+      "table": "penyebab",
+      "name": "uq_penyebab_id_temuan",
+      "nameExplicit": true,
+      "columns": [
+        "id",
+        "temuan_id"
+      ],
+      "nullsNotDistinct": false,
+      "entityType": "uniques"
+    },
+    {
+      "schema": "public",
+      "table": "rekomendasi",
+      "name": "uq_rekom_id_penyebab_temuan",
+      "nameExplicit": true,
+      "columns": [
+        "id",
+        "penyebab_id",
+        "temuan_id"
+      ],
+      "nullsNotDistinct": false,
+      "entityType": "uniques"
+    },
+    {
+      "schema": "public",
+      "name": "v_audit_data_anomali",
+      "definition": "SELECT 'PENYEBAB_AUTO_HEALED'::text AS jenis_catatan, l.nomor_lhp, t.nomor_temuan, p.nomor_sebab, NULL::integer AS nomor_rekomendasi, p.memo_sebab AS keterangan, NULL::integer AS status_legacy, p.status_sebab AS status_baru FROM penyebab p JOIN temuan t ON p.temuan_id = t.id AND t.deleted_at IS NULL JOIN data_umum_lhp l ON t.lhp_id = l.id AND l.deleted_at IS NULL WHERE p.deleted_at IS NULL AND p.is_auto_generated = 1 UNION ALL SELECT 'SELISIH_STATUS_REKOMENDASI'::text AS jenis_catatan, l.nomor_lhp, t.nomor_temuan, p.nomor_sebab, r.nomor_rekomendasi, r.memo_rekomendasi AS keterangan, r.status_rekomendasi_legacy AS status_legacy, r.status_rekomendasi AS status_baru FROM rekomendasi r JOIN penyebab p ON r.penyebab_id = p.id AND p.deleted_at IS NULL JOIN temuan t ON r.temuan_id = t.id AND t.deleted_at IS NULL JOIN data_umum_lhp l ON t.lhp_id = l.id AND l.deleted_at IS NULL WHERE r.deleted_at IS NULL AND r.status_rekomendasi_legacy IS NOT NULL AND r.status_rekomendasi_legacy <> r.status_rekomendasi",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    },
+    {
+      "schema": "public",
+      "name": "v_rekap_lhp_dashboard",
+      "definition": "SELECT l.id AS lhp_id, l.nomor_lhp, l.tanggal_lhp, l.nomor_surat_tugas, l.tahun_pkpt, l.tahun_anggaran_obrik, l.kode_obrik, l.nama_obrik, l.kode_provinsi, p.nama_provinsi, l.kode_group_jenis_obrik, gjo.nama_group_jenis_obrik, l.kode_jenis_obrik, jo.nama_kode_jenis_obrik, l.jumlah_temuan, l.jumlah_temuan_selesai, l.jumlah_rekomendasi, l.jumlah_rekomendasi_selesai, CASE WHEN l.jumlah_rekomendasi > 0 THEN round(l.jumlah_rekomendasi_selesai::numeric * 100.0 / l.jumlah_rekomendasi::numeric, 2) ELSE 100.00 END AS persen_rekomendasi_selesai, l.total_nilai_rekomendasi, l.saldo_keuangan, l.total_nilai_rekomendasi - l.saldo_keuangan AS total_tl_disetujui, l.status FROM data_umum_lhp l LEFT JOIN ref_kode_provinsi p ON l.kode_provinsi = p.kode_provinsi LEFT JOIN ref_kode_group_jenis_obrik gjo ON l.kode_group_jenis_obrik = gjo.kode_group_jenis_obrik LEFT JOIN ref_kode_jenis_obrik jo ON l.kode_jenis_obrik = jo.kode_jenis_obrik WHERE l.deleted_at IS NULL",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    },
+    {
+      "schema": "public",
+      "name": "v_rekomendasi_lengkap",
+      "definition": "SELECT r.id, r.penyebab_id, r.temuan_id, r.nomor_rekomendasi, r.kode_group_rekomendasi, r.kode_rekomendasi, r.nilai_rp_rekomendasi, r.memo_rekomendasi, r.status_rekomendasi_legacy, r.tanggal_koreksi, r.user_id, r.tanggal_update_user_id, r.status_rekomendasi, r.created_at, r.updated_at, r.deleted_at, p.nomor_sebab, p.kode_sebab, p.memo_sebab, t.lhp_id, t.nomor_temuan, t.kode_temuan, t.nilai_rp_temuan, t.memo_temuan, l.nomor_lhp, l.tanggal_lhp, l.nama_obrik, l.tahun_pkpt FROM rekomendasi r JOIN penyebab p ON r.penyebab_id = p.id AND p.deleted_at IS NULL JOIN temuan t ON r.temuan_id = t.id AND t.deleted_at IS NULL JOIN data_umum_lhp l ON t.lhp_id = l.id AND l.deleted_at IS NULL WHERE r.deleted_at IS NULL",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    },
+    {
+      "schema": "public",
+      "name": "v_saldo_rekomendasi_aktif",
+      "definition": "SELECT r.id AS rekomendasi_id, l.id AS lhp_id, l.nomor_lhp, l.tanggal_lhp, l.tahun_pkpt, l.kode_obrik, l.nama_obrik, l.nama_penanggung_jawab_obrik, t.nomor_temuan, p.nomor_sebab, r.nomor_rekomendasi, r.memo_rekomendasi, r.status_rekomendasi, r.nilai_rp_rekomendasi, COALESCE(sum(tl.nilai_rp_tindaklanjut), 0.00) AS nilai_tl_masuk, GREATEST(0.00, r.nilai_rp_rekomendasi - COALESCE(sum(tl.nilai_rp_tindaklanjut), 0.00)) AS sisa_saldo, count(tl.id) AS jumlah_kali_tl, max(tl.tanggal_tindaklanjut) AS tanggal_tl_terakhir FROM rekomendasi r JOIN penyebab p ON r.penyebab_id = p.id AND p.deleted_at IS NULL JOIN temuan t ON r.temuan_id = t.id AND t.deleted_at IS NULL JOIN data_umum_lhp l ON t.lhp_id = l.id AND l.deleted_at IS NULL LEFT JOIN tindaklanjut tl ON tl.rekomendasi_id = r.id AND tl.deleted_at IS NULL WHERE r.deleted_at IS NULL AND (r.status_rekomendasi = ANY (ARRAY[1, 2])) GROUP BY r.id, l.id, l.nomor_lhp, l.tanggal_lhp, l.tahun_pkpt, l.kode_obrik, l.nama_obrik, l.nama_penanggung_jawab_obrik, t.nomor_temuan, p.nomor_sebab, r.nomor_rekomendasi, r.memo_rekomendasi, r.status_rekomendasi, r.nilai_rp_rekomendasi",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    },
+    {
+      "schema": "public",
+      "name": "v_statistik_per_tahun_pkpt",
+      "definition": "SELECT COALESCE(tahun_pkpt, 0) AS tahun_pkpt, count(id) AS total_lhp, sum( CASE WHEN status = 3 THEN 1 ELSE 0 END) AS lhp_selesai, sum( CASE WHEN status = 2 THEN 1 ELSE 0 END) AS lhp_proses, sum( CASE WHEN status = 1 THEN 1 ELSE 0 END) AS lhp_belum, sum(jumlah_temuan) AS total_temuan, sum(jumlah_temuan_selesai) AS total_temuan_selesai, sum(jumlah_rekomendasi) AS total_rekomendasi, sum(jumlah_rekomendasi_selesai) AS total_rekomendasi_selesai, COALESCE(sum(total_nilai_rekomendasi), 0.00) AS total_nilai_rekomendasi, COALESCE(sum(saldo_keuangan), 0.00) AS total_saldo_keuangan FROM data_umum_lhp WHERE deleted_at IS NULL GROUP BY (COALESCE(tahun_pkpt, 0)) ORDER BY (COALESCE(tahun_pkpt, 0)) DESC",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    },
+    {
+      "schema": "public",
+      "name": "v_temuan_lengkap",
+      "definition": "SELECT t.id AS temuan_id, t.nomor_temuan, t.kode_group_temuan, gt.nama_kode_group_temuan, t.kode_temuan, kt.nama_kode_temuan, t.nilai_rp_temuan, t.memo_temuan, t.status_temuan, t.jumlah_sebab, l.id AS lhp_id, l.nomor_lhp, l.tanggal_lhp, l.tahun_pkpt, l.kode_obrik, l.nama_obrik, l.kode_provinsi, p.nama_provinsi, l.kode_jenis_obrik, jo.nama_kode_jenis_obrik FROM temuan t JOIN data_umum_lhp l ON t.lhp_id = l.id AND l.deleted_at IS NULL LEFT JOIN ref_kode_group_temuan gt ON t.kode_group_temuan = gt.kode_group_temuan LEFT JOIN ref_kode_temuan kt ON t.kode_temuan = kt.kode_temuan LEFT JOIN ref_kode_provinsi p ON l.kode_provinsi = p.kode_provinsi LEFT JOIN ref_kode_jenis_obrik jo ON l.kode_jenis_obrik = jo.kode_jenis_obrik WHERE t.deleted_at IS NULL",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    },
+    {
+      "schema": "public",
+      "name": "v_tindaklanjut_lengkap",
+      "definition": "SELECT tl.id, tl.rekomendasi_id, tl.penyebab_id, tl.temuan_id, tl.nomor_tindaklanjut, tl.kode_group_tindaklanjut, tl.kode_tindaklanjut, tl.nilai_rp_tindaklanjut, tl.total_nilai_rp_tindaklanjut, tl.bukti_tptd, tl.memo_tindaklanjut, tl.kode_status_tindaklanjut, tl.tanggal_tindaklanjut, tl.tanggal_laporan, tl.user_id, tl.user_id_insert, tl.nomor_bukti_ssbp, tl.tanggal_ssbp, tl.path_ssbp, tl.nomor_validasi_bank, tl.tanggal_validasi_bank, tl.path_validasi_bank, tl.nomor_bukti_kppn, tl.tanggal_bukti_kppn, tl.path_bukti_kppn, tl.created_at, tl.updated_at, tl.deleted_at, r.nomor_rekomendasi, r.nilai_rp_rekomendasi, r.status_rekomendasi, p.nomor_sebab, p.memo_sebab, t.lhp_id, t.nomor_temuan, l.nomor_lhp, l.tanggal_lhp, l.nama_obrik, l.tahun_pkpt FROM tindaklanjut tl JOIN rekomendasi r ON tl.rekomendasi_id = r.id AND r.deleted_at IS NULL JOIN penyebab p ON tl.penyebab_id = p.id AND p.deleted_at IS NULL JOIN temuan t ON tl.temuan_id = t.id AND t.deleted_at IS NULL JOIN data_umum_lhp l ON t.lhp_id = l.id AND l.deleted_at IS NULL WHERE tl.deleted_at IS NULL",
+      "with": null,
+      "withNoData": null,
+      "using": null,
+      "tablespace": null,
+      "materialized": false,
+      "entityType": "views"
+    }
+  ]
+}

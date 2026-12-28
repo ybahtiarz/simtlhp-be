@@ -1,14 +1,16 @@
-import { drizzle } from "drizzle-orm/mysql2";
-import mysql from "mysql2/promise";
+import { drizzle } from "drizzle-orm/postgres";
 import { env } from "../config/env";
-import * as schema from "./schema";
+import { relations } from "../db/relations";
 
-const poolConnection = mysql.createPool({
-  uri: env.DB_URL,
+export const db = drizzle({
+  connection: {
+    host: env.DB_HOST!,
+    port: Number(env.DB_PORT!),
+    user: env.DB_USERNAME!,
+    password: env.DB_PASSWORD!,
+    database: env.DB_DATABASE!,
+  },
+  relations,
 });
 
-export const db = drizzle(poolConnection, {
-  schema,
-  // schema: { ...schema, ...relations }, // gunakan ini jika ada relations.ts
-  mode: "default",
-});
+export * as schema from "./schema";
