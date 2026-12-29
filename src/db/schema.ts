@@ -20,9 +20,9 @@ export const dataUmumLhp = pgTable(
   {
     id: bigserial({ mode: "number" }).primaryKey(),
     nomorLhp: text("nomor_lhp").notNull(),
-    tanggalLhp: date("tanggal_lhp"),
-    nomorSuratTugas: text("nomor_surat_tugas"),
-    tanggalSuratTugas: date("tanggal_surat_tugas"),
+    tanggalLhp: date("tanggal_lhp").notNull(),
+    nomorSuratTugas: text("nomor_surat_tugas").notNull(),
+    tanggalSuratTugas: date("tanggal_surat_tugas").notNull(),
     tahunAnggaranObrik: integer("tahun_anggaran_obrik"),
     kodeObrik: text("kode_obrik"),
     namaObrik: text("nama_obrik"),
