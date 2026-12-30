@@ -38,7 +38,7 @@ export async function update(id: number, data: UpdateLHPInput) {
     .where(eq(schema.dataUmumLhp.id, id))
     .returning();
 
-  return found;
+  return found ?? null;
 }
 
 /**
@@ -62,7 +62,7 @@ export async function softDelete(id: number) {
     )
     .returning({ id: schema.dataUmumLhp.id });
 
-  return deleted;
+  return deleted ?? null;
 }
 
 /**
