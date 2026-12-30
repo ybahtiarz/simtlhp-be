@@ -9,8 +9,21 @@ import {
 import { createLHP, deleteLHP, getLHP, listLHP } from "./lhp.service";
 import { update } from "./lhp.repo";
 
+/**
+ * Definisi endpoint HTTP untuk modul manajemen data umum LHP (`/api/v1/lhp`).
+ *
+ * @remarks
+ * Daftar `route` yang tersedia:
+ *
+ * | Method | Endpoint | Validasi | Deskripsi |
+ * | :--- | :--- | :--- | :--- |
+ * | `GET` | `/:id` | {@link idParamSchema} | Mengambil detail LHP berdasarkan `id`. |
+ * | `GET` | `/` | {@link listQuerySchema} | Mengambil daftar ringkasan LHP beserta metadata paginasi. |
+ * | `POST` | `/` | {@link createLhpSchema} | Membuat data LHP baru (HTTP `201`). |
+ * | `PATCH` | `/:id` | {@link idParamSchema}, {@link updateLhpSchema} | Memperbarui sebagian data LHP berdasarkan `id`. |
+ * | `DELETE` | `/:id` | {@link idParamSchema} | Menghapus data LHP secara soft delete. |
+ */
 export const routes = new Hono()
-  // GET /api/v1/lhp/:id
   .get("/:id", validate("param", idParamSchema), async (c) => {
     const { id } = c.req.valid("param");
     const result = await getLHP(id);
@@ -20,7 +33,6 @@ export const routes = new Hono()
       data: result,
     });
   })
-  // GET /api/v1/lhp?page=<number>&limit<number>&keyword=<string>&status=<number>
   .get("/", validate("query", listQuerySchema), async (c) => {
     const query = c.req.valid("query");
     const { data, meta } = await listLHP(query);
@@ -31,7 +43,6 @@ export const routes = new Hono()
       meta,
     });
   })
-  // POST /api/v1/lhp
   .post("/", validate("json", createLhpSchema), async (c) => {
     const data = c.req.valid("json");
     await createLHP(data);
@@ -43,7 +54,6 @@ export const routes = new Hono()
       201,
     );
   })
-  // PATCH /api/v1/lhp/:id
   .patch(
     "/:id",
     validate("param", idParamSchema),
@@ -56,7 +66,6 @@ export const routes = new Hono()
       return c.json({ message: "Berhasil mengubah LHP", data: result });
     },
   )
-  // DELETE /api/v1/lhp/:id
   .delete("/:id", validate("param", idParamSchema), async (c) => {
     const { id } = c.req.valid("param");
     await deleteLHP(id);

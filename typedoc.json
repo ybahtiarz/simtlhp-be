@@ -1,0 +1,12 @@
+{
+  "$schema": "https://typedoc.org",
+  "name": "SIMTLHP Backend API Docs",
+  "entryPoints": ["src"],
+  "entryPointStrategy": "expand",
+  "exclude": ["**/*.test.ts", "**/*.spec.ts", "src/index.ts", "drizzle"],
+  "out": "docs",
+  "readme": "README.md",
+  "skipErrorChecking": true,
+  "excludeExternals": true,
+  "excludePrivate": true
+}

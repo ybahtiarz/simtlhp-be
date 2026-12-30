@@ -1,10 +1,12 @@
 import { z } from "zod";
 
-// Helper untuk schema decimal di db schema
-// const decimalSchema = z
-//   .union([z.number(), z.string()])
-//   .transform((v) => String(v));
-
+/**
+ * Skema validasi untuk membuat LHP.
+ *
+ * @remarks
+ * Wajib mengisi nomor dan tanggal LHP, nomor dan tanggal ST, kode obrik, nama obrik
+ * kode provinsi, kode kabupaten/kota, kode jenis obrik, kode grup jenis obrik, nama dan NIP penanggung jawab obrik.
+ */
 export const createLhpSchema = z.object({
   nomorLhp: z.string(),
   tanggalLhp: z.coerce.date().transform((d) => d.toISOString().split("T")[0]),
@@ -33,12 +35,27 @@ export const createLhpSchema = z.object({
   pathLhp: z.string().optional(),
 });
 
+/**
+ * Skema validasi untuk update LHP.
+ *
+ * @remarks
+ * Semua field bersifat optional, menggunakan .partial() dari {@link createLhpSchema}.
+ */
 export const updateLhpSchema = createLhpSchema.partial();
 
+/**
+ * Skema validasi untuk path parameter ID LHP.
+ */
 export const idParamSchema = z.object({
   id: z.coerce.number().int().positive(),
 });
 
+/**
+ * Skema validasi untuk query parameter.
+ *
+ * @remarks
+ * Khusus untuk daftar LHP, secara default page = 1, limit = 10.
+ */
 export const listQuerySchema = z.object({
   search: z.string().trim().optional(),
   status: z.coerce.number().int().optional(),
@@ -46,6 +63,17 @@ export const listQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(100).default(10),
 });
 
+/**
+ * Tipe data input untuk membuat LHP diturunkan dari {@link createLhpSchema}.
+ */
 export type CreateLHPInput = z.infer<typeof createLhpSchema>;
+
+/**
+ * Tipe data input untuk mengubah LHP diturunkan dari {@link updateLhpSchema}.
+ */
 export type UpdateLHPInput = z.infer<typeof updateLhpSchema>;
+
+/**
+ * Tipe data query parameter untuk filter dan paginasi daftar LHP diturunkan dari {@link listQuerySchema}.
+ */
 export type ListQuery = z.infer<typeof listQuerySchema>;
