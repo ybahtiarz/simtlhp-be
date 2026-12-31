@@ -14,3 +14,4 @@ export const db = drizzle({
 });
 
 export * as schema from "./schema";
+export { callPgFn } from "../db/pg-fn";
