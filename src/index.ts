@@ -1,6 +1,7 @@
 import { Hono } from "hono";
 import { logger } from "hono/logger";
 import { routes as lhpRoutes } from "./modules/lhp/lhp.routes";
+import { routes as temuanRoutes } from "./modules/temuan/temuan.routes";
 import { errorHandler } from "./lib/errors";
 
 const app = new Hono();
@@ -18,7 +19,10 @@ app.notFound((c) =>
   ),
 );
 
-const routes = app.basePath("/api/v1").route("/lhp", lhpRoutes);
+const routes = app
+  .basePath("/api/v1")
+  .route("/lhp", lhpRoutes)
+  .route("/temuan", temuanRoutes);
 
 export type AppType = typeof routes;
 export default app;
