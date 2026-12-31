@@ -1,8 +1,9 @@
-import { eq, or, and, desc, count, ilike, isNull } from "drizzle-orm";
+import { eq, or, and, desc, count, ilike, isNull, inArray } from "drizzle-orm";
 import { db } from "../../db";
 import { CreateLHPInput, UpdateLHPInput, ListQuery } from "./lhp.schema";
 import { schema } from "../../db";
 
+const { dataUmumLhp, temuan, penyebab, rekomendasi, tindaklanjut } = schema;
 /**
  * Menyimpan data umum LHP baru ke dalam database.
  *
@@ -54,15 +55,40 @@ export async function update(id: number, data: UpdateLHPInput) {
  * ```
  */
 export async function softDelete(id: number) {
-  const [deleted] = await db
-    .update(schema.dataUmumLhp)
-    .set({ deletedAt: new Date() })
-    .where(
-      and(eq(schema.dataUmumLhp.id, id), isNull(schema.dataUmumLhp.deletedAt)),
-    )
-    .returning({ id: schema.dataUmumLhp.id });
+  return db.transaction(async (tx) => {
+    const now = new Date();
+    const deleted = { deletedAt: now, updatedAt: now };
 
-  return deleted ?? null;
+    // UPDATE ini sekaligus mengunci baris LHP
+    const [row] = await tx
+      .update(dataUmumLhp)
+      .set(deleted)
+      .where(and(eq(dataUmumLhp.id, id), isNull(dataUmumLhp.deletedAt)))
+      .returning({ id: dataUmumLhp.id });
+
+    if (!row) return null;
+
+    const temuanIds = tx
+      .select({ id: temuan.id })
+      .from(temuan)
+      .where(eq(temuan.lhpId, id));
+
+    for (const table of [tindaklanjut, rekomendasi, penyebab]) {
+      await tx
+        .update(table)
+        .set(deleted)
+        .where(
+          and(inArray(table.temuanId, temuanIds), isNull(table.deletedAt)),
+        );
+    }
+
+    await tx
+      .update(temuan)
+      .set(deleted)
+      .where(and(eq(temuan.lhpId, id), isNull(temuan.deletedAt)));
+
+    return row;
+  });
 }
 
 /**
