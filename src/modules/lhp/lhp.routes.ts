@@ -45,11 +45,12 @@ export const routes = new Hono()
   })
   .post("/", validate("json", createLhpSchema), async (c) => {
     const data = c.req.valid("json");
-    await createLHP(data);
+    const { id } = await createLHP(data);
 
     return c.json(
       {
         message: "Berhasil membuat LHP",
+        data: { id },
       },
       201,
     );
