@@ -373,16 +373,14 @@ export const temuan = pgTable(
   {
     id: bigserial({ mode: "number" }).primaryKey(),
     lhpId: bigint("lhp_id", { mode: "number" }).notNull(),
-    nomorTemuan: integer("nomor_temuan").notNull(),
+    nomorTemuan: integer("nomor_temuan"),
     kodeGroupTemuan: integer("kode_group_temuan"),
     kodeTemuan: integer("kode_temuan"),
     nilaiRpTemuan: numeric("nilai_rp_temuan", {
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
+    }).default(0.0),
     memoTemuan: text("memo_temuan"),
     statusTemuanLegacy: integer("status_temuan_legacy"),
     jumlahSebab: integer("jumlah_sebab").default(0),
@@ -390,16 +388,12 @@ export const temuan = pgTable(
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
+    }).default(0.0),
     nilaiRpTindaklanjut: numeric("nilai_rp_tindaklanjut", {
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
+    }).default(0.0),
     tanggalKoreksi: date("tanggal_koreksi"),
     userId: text("user_id"),
     tanggalUpdateUserId: timestamp("tanggal_update_user_id"),
@@ -410,37 +404,29 @@ export const temuan = pgTable(
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
+    }).default(0.0),
     realisasiAnggaranObrik: numeric("realisasi_anggaran_obrik", {
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
+    }).default(0.0),
     anggaranObrikYgDiaudit: numeric("anggaran_obrik_yg_diaudit", {
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
+    }).default(0.0),
     nilaiRpPotensiKerugian: numeric("nilai_rp_potensi_kerugian", {
       mode: "number",
       precision: 18,
       scale: 2,
-    })
-      .default(0.0)
-      .notNull(),
-    statusTemuan: integer("status_temuan").default(1).notNull(),
-    createdAt: timestamp("created_at", { withTimezone: true })
-      .default(sql`now()`)
-      .notNull(),
-    updatedAt: timestamp("updated_at", { withTimezone: true })
-      .default(sql`now()`)
-      .notNull(),
+    }).default(0.0),
+    statusTemuan: integer("status_temuan").default(1),
+    createdAt: timestamp("created_at", { withTimezone: true }).default(
+      sql`now()`,
+    ),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).default(
+      sql`now()`,
+    ),
     deletedAt: timestamp("deleted_at", { withTimezone: true }),
   },
   (table) => [
